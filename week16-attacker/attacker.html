@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSRF Test Page</title>
+</head>
+<body>
+    <h1>CSRF Demonstration</h1>
+
+    <form
+        id="csrf-form"
+        action="http://localhost/week16/change-email.php"
+        method="POST"
+    >
+        <input
+            type="hidden"
+            name="email"
+            value="csrf-test@example.com"
+        >
+    </form>
+
+    <script>
+        document.getElementById('csrf-form').submit();
+    </script>
+</body>
+</html>
