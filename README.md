@@ -38,3 +38,23 @@ A PHP and MySQL project developed for Web Systems Training.
 This project is for learning and development. Review `findings.md` for the OWASP security audit and outstanding recommendations.
 
 Never commit local database credentials.
+
+
+
+## Week 17-18: Workflow and Deployment
+
+This project demonstrates version control,
+branching, merging, and deployment preparation.
+
+### Technologies
+- PHP
+- MySQL
+- HTML
+- CSS
+- JavaScript
+- Git and GitHub
+
+### Deployment
+- Local deployment using XAMPP
+- Database configuration
+- Online deployment preparation
