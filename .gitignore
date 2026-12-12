@@ -1,0 +1,17 @@
+
+# Private configuration
+config.php
+.env
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Temporary files
+*.log
+*.tmp
+
+# IDE and operating system
+.vscode/
+.DS_Store
+Thumbs.db
